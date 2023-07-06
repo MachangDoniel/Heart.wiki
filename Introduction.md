@@ -1,7 +1,7 @@
 This is the android project developed for CSE 3120
 
 ##  Credit:
-###     Biduyt Das
+<a href:"https://github.com/PKD118> Biduyt Das</a>
         1907118
 
 ###     Doniel Tripura
