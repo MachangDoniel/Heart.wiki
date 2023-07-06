@@ -2,13 +2,13 @@
 
 ##  Credit:
 ##     Biduyt Das
-       #### 1907118
-       #### https://github.com/PKD118
+####   1907118
+####   https://github.com/PKD118
 
 
 ##     Doniel Tripura
-       #### 1907121
-       #### https://github.com/MachangDoniel
+####   1907121
+####   https://github.com/MachangDoniel
 
 ## Submitted To:
 ###     Shafin Ahmed Dipto
