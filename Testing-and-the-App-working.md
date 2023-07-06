@@ -6,7 +6,8 @@ Here is the video of the app functioning
 
 Here is the video of Unit testing of app
 <br />
-<a href="https://youtu.be/IztQ0UG0h9Y">Watch Unit Testing</a>
+<a href="https://youtu.be/IztQ0UG0h9Y">Watch Unit Testing</a><br />
+
 Here is the video of UI testing of app
 <br />
 
