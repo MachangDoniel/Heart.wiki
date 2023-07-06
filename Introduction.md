@@ -1,17 +1,18 @@
 This is the android project developed for CSE 3120
 
- Credit:
-     Biduyt Das
-       1907118
-       https://github.com/PKD118
-     Doniel Tripura
-       1907121
-       https://github.com/MachangDoniel
+> **Credit**:<br/>
+     Biduyt Das<br />
+       1907118<br />
+       https://github.com/PKD118<br />
+     Doniel Tripura<br />
+       1907121<br />
+https://github.com/MachangDoniel<br />
 
-Submitted To:
-        Shafin Ahmed Dipto
-        Lecturer,
-        Dept. of CSE,KUET
+
+> **Submitted To:**<br/>
+        Shafin Ahmed Dipto<br />
+        Lecturer,<br />
+        Dept. of CSE,KUET<br />
 
 
 
