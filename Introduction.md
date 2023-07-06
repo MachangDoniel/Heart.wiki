@@ -4,9 +4,7 @@ This is the android project developed for CSE 3120
      Biduyt Das
        1907118
        https://github.com/PKD118
-
-
-    Doniel Tripura
+     Doniel Tripura
        1907121
        https://github.com/MachangDoniel
 
